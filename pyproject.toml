@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-skill-validator"
+version = "0.1.0"
+description = "Validate SKILL.md packages for AI agents: frontmatter, naming, duplicates, broken links."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+agent-skill-validator = "agent_skill_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
